@@ -9,12 +9,12 @@ export const SITE: Site = {
 };
 
 export const HOME: Metadata = {
-  TITLE: "Lê Quang Phú – Data Analyst & Finance Professional",
-  DESCRIPTION: "Portfolio and resume of Lê Quang Phú, data analyst, open-source contributor, and finance professional specialized in blockchain, data engineering, and financial strategy.",
+  TITLE: "Lê Quang Phú – Data Analytics & ML Engineer",
+  DESCRIPTION: "Portfolio of Lê Quang Phú, a data analytics / ML engineer with 8+ years across predictive modeling, time-series forecasting, and behavior-based anomaly detection. Production experience at FPT Vietnam and Tiki, plus open-source work in DeFi analytics (Uniswap Analytics Grants winner).",
   ABOUT: [
-    "I am a skilled data analyst, open-source contributor, and finance professional with over eight years of experience in data engineering, blockchain data decoding, and financial strategy. Expert in developing advanced ETL pipelines, including a cryptocurrency protocol valuation tool analyzing over 5,000 protocols using data from DeFiLlama and CoinMarketCap APIs, complemented by a React dashboard for real-time financial insights.",
-    "Proficient in decoding logs and traces of EVM-based chains, leveraging tools such as SQL, Python, dbt, Airflow, Superset, and platforms like Dune.com and Google Cloud Platform to process large-scale blockchain data and drive operational efficiency. Successfully led teams, secured grants, and optimized business processes, with a strong foundation in financial planning and analysis.",
-    "Committed to delivering innovative, data-driven solutions in dynamic, high-impact environments. Holds CFA Level I and data science certifications, complemented by a Bachelor's in Corporate Finance."
+    "Data Analytics / Machine Learning engineer with 8+ years across predictive analytics, time-series forecasting, and behavior-based anomaly detection. Production experience at FPT Vietnam (state-space sales forecasting) and Tiki (growth analytics + FP&A), plus an active open-source presence in DeFi analytics (Uniswap Analytics Grants 1st-prize winner, Sep 2024). CFA Level I.",
+    "Looking for a Senior IC or FDE role where I own end-to-end data products in production — analytics, modeling, and stakeholder delivery together — at companies that ship decisions, not dashboards.",
+    "Stack: Python (Pandas, NumPy, Polars, StatsModels), SQL (BigQuery, PostgreSQL, DuckDB), dbt, Airflow, Snowflake, Databricks, Tableau, Power BI, Superset, Amplitude, Streamlit. Modeling strengths: state-space / ARIMA / exponential smoothing time-series, A/B testing, anomaly detection, classification, clustering."
   ]
 };
 
