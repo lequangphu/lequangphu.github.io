@@ -2,6 +2,7 @@
 title: "NYC Taxi Spatiotemporal Analysis"
 description: "A comprehensive spatiotemporal data analysis project demonstrating EDA, zone grouping, and behavior-based anomaly detection on NYC Yellow Taxi trip data with interactive Streamlit dashboard."
 date: "Mar 11 2026"
+draft: true
 demoURL: "https://nyc-taxi-spatiotemporal-analysis.streamlit.app/"
 repoURL: "https://github.com/lequangphu/nyc-taxi-spatiotemporal-analysis"
 ---
