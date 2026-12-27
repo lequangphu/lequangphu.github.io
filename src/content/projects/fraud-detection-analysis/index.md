@@ -2,6 +2,7 @@
 title: "Credit Card Fraud Detection: Rules vs Machine Learning"
 description: "Comparing rule-based detection with Random Forest ML on 1.3M credit card transactions"
 date: "Mar 18 2026"
+draft: true
 ---
 
 Credit card fraud is a massive problem for financial institutions and consumers alike. In this analysis, I explore a dataset of 1.3 million credit card transactions to understand fraud patterns, build rule-based detection systems, and compare them against a machine learning approach.
