@@ -9,12 +9,12 @@ export const SITE: Site = {
 };
 
 export const HOME: Metadata = {
-  TITLE: "Lê Quang Phú – Data Analytics & ML Engineer",
-  DESCRIPTION: "Portfolio of Lê Quang Phú, a data analytics / ML engineer with 8+ years across predictive modeling, time-series forecasting, and behavior-based anomaly detection. Production experience at FPT Vietnam and Tiki, plus open-source work in DeFi analytics (Uniswap Analytics Grants winner).",
+  TITLE: "Lê Quang Phú – Data & Analytics Engineer | Agentic Engineering",
+  DESCRIPTION: "Portfolio of Lê Quang Phú, a Data & Analytics Engineer specializing in data and ML pipelines, causal and time-series modeling, and Agentic Engineering / AI-assisted workflows. Experience at FPT Software and Tiki, 2x 1st-prize winner at Uniswap Foundation Unigrants Community Analytics Program (2023), and CFA Level I.",
   ABOUT: [
-    "Data Analytics / Machine Learning engineer with 8+ years across predictive analytics, time-series forecasting, and behavior-based anomaly detection. Production experience at FPT Vietnam (state-space sales forecasting) and Tiki (growth analytics + FP&A), plus an active open-source presence in DeFi analytics (Uniswap Analytics Grants 1st-prize winner, Sep 2024). CFA Level I.",
-    "Looking for a Senior IC or FDE role where I own end-to-end data products in production — analytics, modeling, and stakeholder delivery together — at companies that ship decisions, not dashboards.",
-    "Stack: Python (Pandas, NumPy, Polars, StatsModels), SQL (BigQuery, PostgreSQL, DuckDB), dbt, Airflow, Snowflake, Databricks, Tableau, Power BI, Superset, Amplitude, Streamlit. Modeling strengths: state-space / ARIMA / exponential smoothing time-series, A/B testing, anomaly detection, classification, clustering."
+    "Data & Analytics Engineer with a strong foundation in data platforms, ML pipelines, and causal/time-series modeling, focused on advancing Agentic Engineering and AI-assisted delivery workflows. Production experience at FPT Software and Tiki, 2x 1st-prize winner at the Uniswap Foundation Unigrants Community Analytics Program (2023) for Uniswap User Origin and Uniswap Memecoin Mania, and CFA Level I.",
+    "Focused on owning end-to-end data products and reliable, governed AI-assisted engineering workflows that turn analytics and modeling into production decisions.",
+    "Stack: Python, SQL, dbt, Dataiku DSS, Snowflake, GitHub Copilot, Claude Code, Looker Studio, Superset, Amplitude. Modeling strengths: causal inference (DML), time-series modeling, A/B testing, anomaly detection, and regression/classification pipelines."
   ]
 };
 
